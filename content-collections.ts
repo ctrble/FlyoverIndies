@@ -21,6 +21,16 @@ const calendar = defineSingleton({
   }),
 });
 
+const aboutUs = defineSingleton({
+  name: "about-us",
+  filePath: "./src/static-content/about-us.md",
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    content: z.string(),
+  }),
+});
+
 export default defineConfig({
-  content: [intro, calendar],
+  content: [intro, calendar, aboutUs],
 });
