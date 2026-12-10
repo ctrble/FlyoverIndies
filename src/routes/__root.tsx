@@ -2,6 +2,8 @@ import { HeadContent, Scripts, createRootRoute } from "@tanstack/react-router";
 import { TanStackRouterDevtoolsPanel } from "@tanstack/react-router-devtools";
 import { TanStackDevtools } from "@tanstack/react-devtools";
 
+import Menu from "@/components/Menu";
+
 import appCss from "@/styles.css?url";
 
 export const Route = createRootRoute({
@@ -42,6 +44,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
         <HeadContent />
       </head>
       <body>
+        <Menu />
         {children}
         <TanStackDevtools
           config={{
