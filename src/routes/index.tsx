@@ -1,6 +1,8 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
-import { intro } from "content-collections";
+
 import Markdown from "@/components/Markdown";
+
+import { intro } from "content-collections";
 
 export const Route = createFileRoute("/")({
   component: Home,
