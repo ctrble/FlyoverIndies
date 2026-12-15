@@ -31,6 +31,16 @@ const aboutUs = defineSingleton({
   }),
 });
 
+const gameMakingResources = defineSingleton({
+  name: "game-making-resources",
+  filePath: "./src/static-content/game-making-resources.md",
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    content: z.string(),
+  }),
+});
+
 export default defineConfig({
-  content: [intro, calendar, aboutUs],
+  content: [intro, calendar, aboutUs, gameMakingResources],
 });
