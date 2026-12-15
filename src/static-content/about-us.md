@@ -21,15 +21,15 @@ We welcome anyone of any experience or skill level who has an interest in game d
 
 Whether you've never made a game before, or you're a seasoned AAA veteran, you'll find a welcoming and friendly community with Flyover Indies. An interest in making games is what ties us together. Our only expectation of Members is that you follow our [Code of Conduct](#code-of-conduct).
 
-If you're interested in helping out and contributing more to the community by running events or bringing something else to the group, then please reach out with a proposal to an Organizer or Mentor in our Discord. We'll review and (hopefully!) can help make it a reality!
+If you're interested in helping out and contributing more to the community by running events or bringing something else to the group, then please reach out with a proposal to an _Organizer_ or _Mentor_ in our Discord. We'll review and (hopefully!) can help make it a reality!
 
 ### Organizers
 
-Organizers help Flyover Indies by doing self-directed projects for the community, such as planning events like game jams or discussion groups, running a workshop to teach others a new skill, or generally driving Flyover Indies forward to new adventures.
+Organizers help Flyover Indies by doing self-directed community projects, such as planning/hosting events like game jams or discussion groups, running a workshop to teach others a new skill, and driving Flyover Indies forward to new adventures. They help advise Mentors and moderate the community.
 
 ### Mentors
 
-Mentors are more experienced members of Flyover Indies, they are role models in the community and have previously served as an Organizer. Mentors are the leadership of Flyover Indies.
+Mentors are more experienced members of Flyover Indies, they are role models in the community and previously served as an Organizer. Mentors are the leadership of Flyover Indies, helping guide Organizers, moderate the community, and run admin duties.
 
 ## Code of Conduct
 
@@ -48,11 +48,11 @@ In addition, Flyover Indies respects and abides by the policies of any venue whi
 
 ### Reporting
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by contacting us by using [our contact form](/contact), emailing us directly at contact [at] flyoverindies [dot] party, or by direct messaging a Mentor or Organizer in our [Discord](https://discord.gg/8JdcrkR). Complaints will be reviewed by Mentors and Organizers and will result in a response that is deemed necessary and appropriate to the circumstances, which may include expulsion from our community. We take very seriously the safety, well-being, and comfort of everyone in our community.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by emailing us directly at contact [at] flyoverindies [dot] party, or by direct messaging a Mentor or Organizer in our [Discord](https://discord.gg/8JdcrkR). Complaints will be reviewed by Mentors and Organizers and will result in a response that is deemed necessary and appropriate to the circumstances, which may include expulsion from our community. We take very seriously the safety of everyone in our community.
 
 ### Generative AI Policy
 
-In regards to generative AI, we require Flyover Indies members to:
+In regards to generative AI, we require Flyover Indies Members to:
 
 1. Disclose when generative AI is used to create content like artwork, sound, story, localization, and promotional materials, including anything generated dynamically during gameplay.
 2. Abide by per-event rules when participating in a Flyover Indies hosted jam, challenge, project, collaboration, or competition. The event announcement will include relevant information about whether using generative AI to create content is permitted or prohibited.
