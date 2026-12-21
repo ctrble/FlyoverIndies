@@ -12,6 +12,11 @@ body {
   margin: 0;
 }
 
+a:focus {
+  outline: 1px dashed black;
+  outline-offset: 2px;
+}
+
 a[aria-current="page"] {
   color: green;
 }
