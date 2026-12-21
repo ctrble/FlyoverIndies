@@ -5,7 +5,7 @@ description: Our collection of recommended game making tools, all selections are
 
 # Game Making Resources
 
-Looking for tools to get started with making games? We've got you covered with this directory of our favorite resources. These tools are ones that our members use for themselves and recommend to those starting out. We think you'll find these picks to be accessible options for your projects, and can help answer questions about in our [Discord](https://discord.gg/8JdcrkR)!
+Looking for tools to get started with making games? We've got you covered with this directory of our favorite resources. These tools are ones that our members use for themselves and recommend to those starting out or looking for something new. We think you'll find these picks to be accessible options for your projects!
 
 To dive deeper into a wider variety of gamedev topics and tools, the [Awesome Learn Gamedev](https://github.com/dawdle-deer/awesome-learn-gamedev) list is a really amazing resource.
 
