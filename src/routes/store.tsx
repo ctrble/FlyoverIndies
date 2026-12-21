@@ -4,7 +4,7 @@ import Markdown from "@/components/Markdown";
 
 import { storeInfo } from "content-collections";
 
-export const Route = createFileRoute('/store')({
+export const Route = createFileRoute("/store")({
   component: RouteComponent,
   loader: () => {
     if (!storeInfo) {
@@ -12,7 +12,7 @@ export const Route = createFileRoute('/store')({
     }
     return { storeInfo };
   },
-})
+});
 
 function RouteComponent() {
   const { storeInfo } = Route.useLoaderData();
