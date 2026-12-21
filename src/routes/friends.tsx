@@ -1,8 +1,6 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
-
-import Markdown from "@/components/Markdown";
-
 import { otherCommunity } from "content-collections";
+import Markdown from "@/components/Markdown";
 
 export const Route = createFileRoute('/friends')({
   component: RouteComponent,
