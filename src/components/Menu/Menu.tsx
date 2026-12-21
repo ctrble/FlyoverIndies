@@ -8,6 +8,7 @@ export default function Menu() {
       <Link to="/about">About</Link>
       <Link to="/resources">Resources</Link>
       <Link to="/store">Store</Link>
+      <Link to="/friends">Friends</Link>
     </nav>
   );
 }

@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as EventsRouteImport } from './routes/events'
+import { Route as FriendsRouteImport } from './routes/friends'
 import { Route as ResourcesRouteImport } from './routes/resources'
 import { Route as StoreRouteImport } from './routes/store'
 
@@ -30,6 +31,11 @@ const EventsRoute = EventsRouteImport.update({
   path: '/events',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FriendsRoute = FriendsRouteImport.update({
+  id: '/friends',
+  path: '/friends',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ResourcesRoute = ResourcesRouteImport.update({
   id: '/resources',
   path: '/resources',
@@ -45,6 +51,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/events': typeof EventsRoute
+  '/friends': typeof FriendsRoute
   '/resources': typeof ResourcesRoute
   '/store': typeof StoreRoute
 }
@@ -52,6 +59,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/events': typeof EventsRoute
+  '/friends': typeof FriendsRoute
   '/resources': typeof ResourcesRoute
   '/store': typeof StoreRoute
 }
@@ -60,21 +68,30 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/events': typeof EventsRoute
+  '/friends': typeof FriendsRoute
   '/resources': typeof ResourcesRoute
   '/store': typeof StoreRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/about' | '/events' | '/resources' | '/store'
+  fullPaths: '/' | '/about' | '/events' | '/friends' | '/resources' | '/store'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/about' | '/events' | '/resources' | '/store'
-  id: '__root__' | '/' | '/about' | '/events' | '/resources' | '/store'
+  to: '/' | '/about' | '/events' | '/friends' | '/resources' | '/store'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/events'
+    | '/friends'
+    | '/resources'
+    | '/store'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   EventsRoute: typeof EventsRoute
+  FriendsRoute: typeof FriendsRoute
   ResourcesRoute: typeof ResourcesRoute
   StoreRoute: typeof StoreRoute
 }
@@ -102,6 +119,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EventsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/friends': {
+      id: '/friends'
+      path: '/friends'
+      fullPath: '/friends'
+      preLoaderRoute: typeof FriendsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/resources': {
       id: '/resources'
       path: '/resources'
@@ -123,6 +147,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   EventsRoute: EventsRoute,
+  FriendsRoute: FriendsRoute,
   ResourcesRoute: ResourcesRoute,
   StoreRoute: StoreRoute,
 }

@@ -51,6 +51,16 @@ const storeInfo = defineSingleton({
   }),
 });
 
+const otherCommunities = defineSingleton({
+  name: "other-communities",
+  filePath: "./src/static-content/other-communities.md",
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    content: z.string(),
+  }),
+});
+
 export default defineConfig({
-  content: [intro, calendar, aboutUs, gameMakingResources, storeInfo],
+  content: [intro, calendar, aboutUs, gameMakingResources, storeInfo, otherCommunities],
 });
