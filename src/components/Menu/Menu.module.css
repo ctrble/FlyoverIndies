@@ -1,6 +1,24 @@
 .siteLinks {
-  display: grid;
-  gap: var(--size-small);
-  place-content: center;
-  text-align: center;
+    display: grid;
+    gap: var(--size-small);
+    place-content: center;
+    background-color: var(--oxidized-iron);
+}
+
+.link {
+    text-align: center;
+    color: var(--alice-blue);
+    text-decoration: none;
+}
+
+.link:hover:before {
+    content: "– ";
+}
+
+.link:hover:after {
+    content: " –";
+}
+
+.link[aria-current="page"] {
+    color: var(--golden-orange);
 }
