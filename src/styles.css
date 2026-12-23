@@ -2,6 +2,35 @@
   box-sizing: border-box;
 }
 
+html {
+  --size-tiny: 4px;
+  --size-small: 8px;
+  --size-medium: 16px;
+  --size-large: 32px;
+  --size-huge: 64px;
+
+  --size-tiny-responsive: 4rem;
+  --size-small-responsive: 8rem;
+  --size-medium-responsive: 16rem;
+  --size-large-responsive: 32rem;
+  --size-huge-responsive: 64rem;
+
+  --ink-black: #001219;
+  --undefaced-off-white: #ffffe4;
+  --dark-teal: #005f73;
+  --dark-cyan: #0a9396;
+  --pearl-aqua: #94d2bd;
+  --alice-blue: #edf6f9;
+  --vanilla-custard: #e9d8a6;
+  --self-addressed-pinkish-brown: #b17261;
+  --golden-orange: #ee9b00;
+  --burnt-caramel: #ca6702;
+  --rusty-spice: #bb3e03;
+  --oxidized-iron: #ae2012;
+  --brown-red: #9b2226;
+  --accosted-brick-red: #8f1402;
+}
+
 html,
 body,
 #app {
