@@ -1,8 +1,8 @@
 import { Link } from "@tanstack/react-router";
-
+import styles from "./Menu.module.css";
 export default function Menu() {
   return (
-    <nav>
+    <nav className={styles.siteLinks}>
       <Link to="/">Home</Link>
       <Link to="/events">Events</Link>
       <Link to="/about">About</Link>

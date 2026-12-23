@@ -42,10 +42,10 @@ body {
 }
 
 a:focus {
-  outline: 1px dashed black;
-  outline-offset: 2px;
+  outline: 1px dashed var(--ink-black);
+  outline-offset: var(--size-tiny);
 }
 
 a[aria-current="page"] {
-  color: green;
+  color: var(--dark-teal);
 }

@@ -1,0 +1,6 @@
+.siteLinks {
+  display: grid;
+  gap: var(--size-small);
+  place-content: center;
+  text-align: center;
+}
